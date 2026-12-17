@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import SmoothScroll from "@/components/SmoothScroll";
 import GlowPointer from "@/components/GlowPointer";
 import MotionToggle from "@/components/MotionToggle";
+import WhatsAppFab from "@/components/WhatsAppFab";
 
 const rozha = Rozha_One({ weight: "400", subsets: ["latin", "devanagari"], variable: "--font-rozha", display: "swap" });
 const tiro = Tiro_Devanagari_Hindi({ weight: "400", subsets: ["latin", "devanagari"], variable: "--font-tiro", display: "swap" });
@@ -15,9 +16,9 @@ const cormorant = Cormorant({ style: ["italic"], weight: ["500", "600"], subsets
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://amitafoods.example"),
-  title: { default: "Amita Foods | Atta, dals and pulses from Sultanpur", template: "%s | Amita Foods" },
+  title: { default: "Amita Foods | Atta, dals and pulses from Lucknow", template: "%s | Amita Foods" },
   description:
-    "Amita Foods packs 30 kitchen staples: single-grain atta and millet flours, dals and pulses, makhana, sabudana and peanuts. Pure, unmixed, from Sultanpur, Uttar Pradesh.",
+    "Amita Foods packs 30 kitchen staples: single-grain atta and millet flours, dals and pulses, makhana, sabudana and peanuts. Pure, unmixed, from Lucknow, Uttar Pradesh.",
   openGraph: { type: "website", siteName: "Amita Foods", images: ["/pouch/17-arhar-dal-front.webp"] },
 };
 
@@ -34,6 +35,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Footer />
         <GlowPointer />
         <MotionToggle />
+        <WhatsAppFab />
       </body>
     </html>
   );

@@ -98,9 +98,9 @@ export const USES: Record<string, string[]> = {
 
 export const COMPANY = {
   name: "Amita Foods Corporation",
-  street: "116, Prayagpur Chauraha",
-  city: "Sultanpur",
-  pin: "228001",
+  street: "B-06, Ayodhyapuri, Bijnor Road",
+  city: "Lucknow",
+  pin: "226002",
   state: "Uttar Pradesh",
   phone: "7054112326",
   phoneIntl: "917054112326",

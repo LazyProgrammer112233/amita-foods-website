@@ -35,7 +35,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-cream/15">
         <div className="wrap flex flex-wrap items-center justify-between gap-3 py-6 text-[13.5px] text-cream/90">
-          <span>© 2026 {COMPANY.name}. Packed in Sultanpur, Uttar Pradesh.</span>
+          <span>© 2026 {COMPANY.name}.</span>
           <span className="flex gap-6">
             <Link className="inline-flex min-h-11 items-center" href="/story">Our story</Link>
             <Link className="inline-flex min-h-11 items-center" href="/contact">Distributor enquiries</Link>

@@ -8,7 +8,7 @@ import { COMPANY } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   title: "Our story",
-  description: "Amita Foods Corporation packs atta, dals and pulses in Sultanpur, Uttar Pradesh, under one promise: a mother's trust, in every grain.",
+  description: "Amita Foods Corporation packs atta, dals and pulses in Lucknow, Uttar Pradesh, under one promise: a mother's trust, in every grain.",
 };
 
 export default function StoryPage() {

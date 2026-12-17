@@ -48,11 +48,15 @@ export default function JarScene() {
     const pouchImgs: HTMLImageElement[] = LAYERS.map((p) => { const i = new Image(); i.decoding = "async"; i.src = img.card(p); return i; });
     Promise.all(LAYERS.map((p) => grainSprites(p.grain, Math.round((grainSize[p.grain] * 1.8 + 2) * 2 * K)))).then((s) => s.forEach((a, i) => (sprites[i] = a)));
 
+    const packW = () => Math.min(W * 0.26, 170, H * 0.2);
     const layout = () => {
       if (W < 40 || H < 40) return false;
       settled.width = cv.width; settled.height = cv.height;
-      const jw = Math.min(W * 0.62, 400), jh = Math.min(H * 0.56, jw * 1.35);
-      jar = { x: (W - jw) / 2 + W * 0.06, y: H - jh - H * 0.08, w: jw, h: jh };
+      // leave headroom above the jar for the tilted pouch (it reaches about 1.1 pouch-widths above the mouth)
+      const head = packW() * 1.12 + 64;
+      const bottom = H * 0.04;
+      const jw = Math.min(W * 0.62, 400), jh = Math.max(120, Math.min(H * 0.6, jw * 1.35, H - bottom - head));
+      jar = { x: (W - jw) / 2 + W * 0.06, y: H - jh - bottom, w: jw, h: jh };
       cols = new Array(Math.max(1, Math.ceil((jar.w - 24) / cw))).fill(0);
       const layerH = (jar.h - 40) * 0.9 / LAYERS.length;
       perLayer = LAYERS.map((p) => { const d = grainSize[p.grain] * 2 * K * 0.85; return Math.round((layerH * (jar.w - 24)) / (d * d * 0.85)); });
@@ -162,7 +166,7 @@ export default function JarScene() {
       const im = pouchImgs[L];
       const pouring = falls.length > 0 || (spawned < total && prog.current > 0.002);
       const tilt = pouring ? 2.05 : 1.7;
-      const pw = Math.min(W * 0.26, 170), ph = pw * 1.43;
+      const pw = packW(), ph = pw * 1.43;
       const m = mouth();
       if (im.complete && im.naturalWidth) {
         g.save();

@@ -12,7 +12,7 @@ export default function Stockist() {
           Stock all thirty Amita staples on your shelf.
         </h2>
         <p className="mx-auto mt-5 max-w-[48ch] text-[16.5px] text-ink/75">
-          Kirana, supermarket or distributor: call our Sultanpur office or send an enquiry, and we will share the price list and pack sizes.
+          Kirana, supermarket or distributor: call our Lucknow office or send an enquiry, and we will share the price list and pack sizes.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <Link href="/contact" className="btn">Send an enquiry</Link>

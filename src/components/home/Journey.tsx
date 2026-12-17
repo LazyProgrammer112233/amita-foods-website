@@ -8,7 +8,7 @@ const STEPS = [
   { hi: "खेत", en: "From the field", text: "Grain chosen at harvest and checked for colour, size and freshness before it comes in.", art: "/art/11-whole-wheat-atta.svg", alt: "Ears of wheat over a bowl of atta", bg: "var(--l1)", fg: "var(--ink)", grain: "wheat" },
   { hi: "सफ़ाई", en: "Cleaned and sorted", text: "Stones, husk and broken grain taken out before anything is milled or packed.", art: "/art/17-arhar-dal.svg", alt: "A pigeon pea plant over a bowl of toor dal", bg: "var(--l2)", fg: "var(--ink)", grain: "arhar" },
   { hi: "पिसाई", en: "Milled one grain at a time", text: "Each atta is ground on its own, so maize stays maize and ragi stays ragi.", art: "/art/01-makka-atta.svg", alt: "Corn cobs over a bowl of maize flour", bg: "var(--ink2)", fg: "var(--cream)", grain: "corn" },
-  { hi: "पैकिंग", en: "Packed in Sultanpur", text: "Sealed in our pouch with the label you know, ready for the shelf and the kitchen.", art: "/pouch/30-chana-dal-front.webp", alt: "An Amita chana dal pouch", bg: "var(--l4)", fg: "var(--cream)", grain: "chanadal" },
+  { hi: "पैकिंग", en: "Packed with care", text: "Sealed in our pouch with the label you know, ready for the shelf and the kitchen.", art: "/pouch/30-chana-dal-front.webp", alt: "An Amita chana dal pouch", bg: "var(--l4)", fg: "var(--cream)", grain: "chanadal" },
 ];
 
 export default function Journey() {
