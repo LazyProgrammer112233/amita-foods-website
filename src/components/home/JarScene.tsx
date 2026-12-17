@@ -204,9 +204,12 @@ export default function JarScene() {
               ))}
             </ol>
           </div>
-          <div className="relative h-full min-h-0">
-            <canvas ref={cvs} className="absolute inset-0 h-full w-full" aria-label={`A glass jar filling with layers of ${LAYERS.map((l) => l.en).join(", ")}`} role="img" />
-            <p className="tagline absolute bottom-[3%] left-0 right-0 text-center text-[16.5px] text-ink2 md:text-[22px]" aria-live="polite">
+          <div className="flex h-full min-h-0 flex-col pb-[max(16px,3svh)]">
+            {/* the jar gets the space that is left; the caption sits below it in the flow, so they never overlap */}
+            <div className="relative min-h-0 flex-1">
+              <canvas ref={cvs} className="absolute inset-0 h-full w-full" aria-label={`A glass jar filling with layers of ${LAYERS.map((l) => l.en).join(", ")}`} role="img" />
+            </div>
+            <p className="tagline mx-auto mt-4 line-clamp-3 h-[4.05em] max-w-[36ch] shrink-0 px-2 text-center text-[16px] leading-[1.35] text-ink2 md:mt-6 md:text-[20px]" aria-live="polite">
               Now pouring: {p.en}. {p.desc}
             </p>
           </div>

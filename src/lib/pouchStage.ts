@@ -90,8 +90,10 @@ export class Pouch {
       t.anisotropy = Math.min(8, maxAniso);
       // laminated film: a clear glossy coat over a print that is itself fairly matte
       const m = new THREE.MeshPhysicalMaterial({
-        map: t, roughness: 0.52, metalness: 0, envMapIntensity: 0.32,
-        clearcoat: 0.9, clearcoatRoughness: 0.16,
+        // the back is metallised film: a little shinier, so the silver catches the light
+        map: t, roughness: side === "back" ? 0.4 : 0.52, metalness: side === "back" ? 0.12 : 0, envMapIntensity: side === "back" ? 0.4 : 0.32,
+        color: side === "back" ? 0xdedede : 0xffffff,
+        clearcoat: side === "back" ? 0.55 : 0.9, clearcoatRoughness: side === "back" ? 0.22 : 0.16,
         bumpMap: crinkle(), bumpScale: 0.9,
       });
       // print the label a touch richer than the flat file: more saturation and a little more contrast
