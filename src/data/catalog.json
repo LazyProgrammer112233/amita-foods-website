@@ -1,0 +1,615 @@
+{
+ "products": [
+  {
+   "slug": "makka-atta",
+   "file": "01-makka-atta",
+   "n": 1,
+   "cat": "atta",
+   "hi": "मक्का आटा",
+   "en": "Maize Flour",
+   "over": "Single Grain",
+   "desc": "Sun-gold maize, finely milled for soft makki rotis.",
+   "claims": [
+    "Pure & Unmixed",
+    "Zero Maida",
+    "Naturally Gluten-Free"
+   ],
+   "form": "flour",
+   "tint": "#F2CF6E",
+   "speck": null,
+   "grain": "corn"
+  },
+  {
+   "slug": "bajra-atta",
+   "file": "02-bajra-atta",
+   "n": 2,
+   "cat": "atta",
+   "hi": "बाजरा आटा",
+   "en": "Pearl Millet Flour",
+   "over": "Single Grain · Millet",
+   "desc": "Earthy pearl millet flour for hearty winter rotis.",
+   "claims": [
+    "Pure & Unmixed",
+    "Zero Maida",
+    "Naturally Gluten-Free"
+   ],
+   "form": "flour",
+   "tint": "#D6CDAF",
+   "speck": "#7E7860",
+   "grain": "bajra"
+  },
+  {
+   "slug": "ragi-atta",
+   "file": "03-ragi-atta",
+   "n": 3,
+   "cat": "atta",
+   "hi": "रागी आटा",
+   "en": "Finger Millet Flour",
+   "over": "Single Grain · Millet",
+   "desc": "Finger millet flour for rotis, dosas and porridge.",
+   "claims": [
+    "Pure & Unmixed",
+    "Zero Maida",
+    "Naturally Gluten-Free"
+   ],
+   "form": "flour",
+   "tint": "#B88A74",
+   "speck": "#6E3A28",
+   "grain": "ragi"
+  },
+  {
+   "slug": "jau-atta",
+   "file": "04-jau-atta",
+   "n": 4,
+   "cat": "atta",
+   "hi": "जौ आटा",
+   "en": "Barley Flour",
+   "over": "Single Grain",
+   "desc": "Mild, nutty barley flour for soft, wholesome rotis.",
+   "claims": [
+    "Pure & Unmixed",
+    "Zero Maida",
+    "Single Grain"
+   ],
+   "form": "flour",
+   "tint": "#E9D7AA",
+   "speck": "#C8923A",
+   "grain": "barley"
+  },
+  {
+   "slug": "jowar-atta",
+   "file": "05-jowar-atta",
+   "n": 5,
+   "cat": "atta",
+   "hi": "ज्वार आटा",
+   "en": "Sorghum Flour",
+   "over": "Single Grain · Millet",
+   "desc": "Light sorghum flour for soft bhakris and rotis.",
+   "claims": [
+    "Pure & Unmixed",
+    "Zero Maida",
+    "Naturally Gluten-Free"
+   ],
+   "form": "flour",
+   "tint": "#F0E6CC",
+   "speck": "#9A7A58",
+   "grain": "jowar"
+  },
+  {
+   "slug": "chana-atta",
+   "file": "06-chana-atta",
+   "n": 6,
+   "cat": "atta",
+   "hi": "चना आटा",
+   "en": "Whole Gram Flour",
+   "over": "Single Pulse",
+   "desc": "Wholesome gram flour for rotis, cheelas and more.",
+   "claims": [
+    "Pure & Unmixed",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "flour",
+   "tint": "#DDB76E",
+   "speck": "#8A5A2E",
+   "grain": "desi"
+  },
+  {
+   "slug": "kuttu-atta",
+   "file": "07-kuttu-atta",
+   "n": 7,
+   "cat": "atta",
+   "hi": "कुट्टू आटा",
+   "en": "Buckwheat Flour",
+   "over": "Single Seed",
+   "desc": "Buckwheat flour for crisp pooris and pakoras.",
+   "claims": [
+    "Pure & Unmixed",
+    "Zero Maida",
+    "Naturally Gluten-Free"
+   ],
+   "form": "flour",
+   "tint": "#B9AC9A",
+   "speck": "#5E4A3A",
+   "grain": "kuttu"
+  },
+  {
+   "slug": "singhada-atta",
+   "file": "08-singhada-atta",
+   "n": 8,
+   "cat": "atta",
+   "hi": "सिंगाड़ा आटा",
+   "en": "Water Chestnut Flour",
+   "over": "Single Ingredient",
+   "desc": "Water chestnut flour for light pooris and halwa.",
+   "claims": [
+    "Pure & Unmixed",
+    "Zero Maida",
+    "Naturally Gluten-Free"
+   ],
+   "form": "flour",
+   "tint": "#F1E8D4",
+   "speck": "#B8A27A",
+   "grain": "singhada"
+  },
+  {
+   "slug": "chawal-atta",
+   "file": "09-chawal-atta",
+   "n": 9,
+   "cat": "atta",
+   "hi": "चावल आटा",
+   "en": "Rice Flour",
+   "over": "Single Grain",
+   "desc": "Fine rice flour for soft rotis, appams and crisp snacks.",
+   "claims": [
+    "Pure & Unmixed",
+    "Zero Maida",
+    "Naturally Gluten-Free"
+   ],
+   "form": "flour",
+   "tint": "#FAF7EF",
+   "speck": "#C8BFA8",
+   "grain": "rice"
+  },
+  {
+   "slug": "chana-sattu",
+   "file": "10-chana-sattu",
+   "n": 10,
+   "cat": "atta",
+   "hi": "चना सत्तू",
+   "en": "Roasted Gram Flour",
+   "over": "Single Pulse · Roasted",
+   "desc": "Roasted gram flour for sattu sharbat and litti.",
+   "claims": [
+    "Pure & Unmixed",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "flour",
+   "tint": "#D2AA6E",
+   "speck": "#7A4A20",
+   "grain": "roastchana"
+  },
+  {
+   "slug": "whole-wheat-atta",
+   "file": "11-whole-wheat-atta",
+   "n": 11,
+   "cat": "atta",
+   "hi": "होल व्हीट आटा",
+   "en": "Whole Wheat Flour",
+   "over": "Single Grain",
+   "desc": "Wholesome wheat flour for soft, everyday rotis.",
+   "claims": [
+    "Pure & Unmixed",
+    "Zero Maida",
+    "Whole Grain"
+   ],
+   "form": "flour",
+   "tint": "#E6CDA0",
+   "speck": "#C8923A",
+   "grain": "wheat"
+  },
+  {
+   "slug": "multigrain-atta",
+   "file": "12-multigrain-atta",
+   "n": 12,
+   "cat": "atta",
+   "hi": "मल्टीग्रेन आटा",
+   "en": "Multigrain Flour",
+   "over": "Blend Of Grains",
+   "desc": "A wholesome blend of grains for everyday rotis.",
+   "claims": [
+    "Zero Maida",
+    "Multigrain Blend"
+   ],
+   "form": "flour",
+   "tint": "#D8BE90",
+   "speck": "#7A5A3A",
+   "grain": "multi"
+  },
+  {
+   "slug": "besan",
+   "file": "13-besan",
+   "n": 13,
+   "cat": "atta",
+   "hi": "बेसन",
+   "en": "Gram Flour",
+   "over": "Single Pulse",
+   "desc": "Fine besan for pakoras, kadhi and sweets.",
+   "claims": [
+    "Pure & Unmixed",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "flour",
+   "tint": "#F0CB62",
+   "speck": "#B88A1E",
+   "grain": "chanadal"
+  },
+  {
+   "slug": "peanuts",
+   "file": "14-peanuts",
+   "n": 14,
+   "cat": "snack",
+   "hi": "पीनट्स",
+   "en": "Peanuts",
+   "over": "Groundnut",
+   "desc": "Crunchy peanuts for poha, chikki and chutneys.",
+   "claims": [
+    "Pure & Clean",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "peanut"
+  },
+  {
+   "slug": "sabudana",
+   "file": "15-sabudana",
+   "n": 15,
+   "cat": "snack",
+   "hi": "साबूदाना",
+   "en": "Sago Pearls",
+   "over": "Tapioca Pearls",
+   "desc": "Pearly sabudana for khichdi, vadas and kheer.",
+   "claims": [
+    "Pure & Clean",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "sabudana"
+  },
+  {
+   "slug": "makhana",
+   "file": "16-makhana",
+   "n": 16,
+   "cat": "snack",
+   "hi": "मखाना",
+   "en": "Fox Nuts",
+   "over": "Lotus Seeds",
+   "desc": "Light, crunchy makhana for roasting and kheer.",
+   "claims": [
+    "Pure & Clean",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "makhana"
+  },
+  {
+   "slug": "arhar-dal",
+   "file": "17-arhar-dal",
+   "n": 17,
+   "cat": "dal",
+   "hi": "अरहर दाल",
+   "en": "Toor Dal",
+   "over": "Pigeon Pea",
+   "desc": "The comfort of home, in every bowl of dal.",
+   "claims": [
+    "Pure & Clean",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "arhar"
+  },
+  {
+   "slug": "moong-chilka-dal",
+   "file": "18-moong-chilka-dal",
+   "n": 18,
+   "cat": "dal",
+   "hi": "मूंग छिलका दाल",
+   "en": "Moong Chilka Dal",
+   "over": "Split Green Gram With Skin",
+   "desc": "Light and nourishing, for khichdi and dal.",
+   "claims": [
+    "Pure & Clean",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "chilka"
+  },
+  {
+   "slug": "moong-sabut",
+   "file": "19-moong-sabut",
+   "n": 19,
+   "cat": "dal",
+   "hi": "मूंग साबुत",
+   "en": "Whole Moong",
+   "over": "Whole Green Gram",
+   "desc": "Whole green gram for sprouts, dal and cheela.",
+   "claims": [
+    "Pure & Clean",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "moongsabut"
+  },
+  {
+   "slug": "moong-dhuli",
+   "file": "20-moong-dhuli",
+   "n": 20,
+   "cat": "dal",
+   "hi": "मूंग धुली",
+   "en": "Moong Dhuli Dal",
+   "over": "Split Husked Green Gram",
+   "desc": "Quick to cook, perfect for khichdi and halwa.",
+   "claims": [
+    "Pure & Clean",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "moongdhuli"
+  },
+  {
+   "slug": "urad-kali",
+   "file": "21-urad-kali",
+   "n": 21,
+   "cat": "dal",
+   "hi": "उड़द काली",
+   "en": "Whole Black Urad",
+   "over": "Whole Black Gram",
+   "desc": "Whole black urad for rich, creamy dal makhani.",
+   "claims": [
+    "Pure & Clean",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "uradkali"
+  },
+  {
+   "slug": "urad-hari",
+   "file": "22-urad-hari",
+   "n": 22,
+   "cat": "dal",
+   "hi": "उड़द हरी",
+   "en": "Whole Green Urad",
+   "over": "Whole Gram",
+   "desc": "Wholesome urad for everyday dals.",
+   "claims": [
+    "Pure & Clean",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "uradhari"
+  },
+  {
+   "slug": "kabuli-chana",
+   "file": "23-kabuli-chana",
+   "n": 23,
+   "cat": "dal",
+   "hi": "काबुली चना",
+   "en": "Kabuli Chana",
+   "over": "White Chickpeas",
+   "desc": "Plump white chickpeas for chole and salads.",
+   "claims": [
+    "Pure & Clean",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "kabuli"
+  },
+  {
+   "slug": "rajma-chitra",
+   "file": "24-rajma-chitra",
+   "n": 24,
+   "cat": "dal",
+   "hi": "राजमा चित्रा",
+   "en": "Rajma Chitra",
+   "over": "Speckled Kidney Beans",
+   "desc": "Creamy speckled rajma for slow-cooked rajma chawal.",
+   "claims": [
+    "Pure & Clean",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "rajmachitra"
+  },
+  {
+   "slug": "rajma-lal",
+   "file": "25-rajma-lal",
+   "n": 25,
+   "cat": "dal",
+   "hi": "राजमा लाल",
+   "en": "Rajma Lal",
+   "over": "Red Kidney Beans",
+   "desc": "Rich red rajma for a hearty rajma chawal.",
+   "claims": [
+    "Pure & Clean",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "rajmalal"
+  },
+  {
+   "slug": "desi-chana",
+   "file": "26-desi-chana",
+   "n": 26,
+   "cat": "dal",
+   "hi": "देसी चना",
+   "en": "Desi Chana",
+   "over": "Brown Chickpeas",
+   "desc": "Nutty desi chana for curries, sprouts and chaat.",
+   "claims": [
+    "Pure & Clean",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "desi"
+  },
+  {
+   "slug": "safed-matar",
+   "file": "27-safed-matar",
+   "n": 27,
+   "cat": "dal",
+   "hi": "सफेद मटर",
+   "en": "Safed Matar",
+   "over": "Dried White Peas",
+   "desc": "Dried white peas for ragda, chaat and curries.",
+   "claims": [
+    "Pure & Clean",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "safedmatar"
+  },
+  {
+   "slug": "masoor-malka",
+   "file": "28-masoor-malka",
+   "n": 28,
+   "cat": "dal",
+   "hi": "मसूर मलका",
+   "en": "Masoor Malka",
+   "over": "Split Red Lentils",
+   "desc": "Quick-cooking red lentils for a comforting everyday dal.",
+   "claims": [
+    "Pure & Clean",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "masoormalka"
+  },
+  {
+   "slug": "masoor-kali",
+   "file": "29-masoor-kali",
+   "n": 29,
+   "cat": "dal",
+   "hi": "मसूर काली",
+   "en": "Whole Masoor",
+   "over": "Whole Brown Lentils",
+   "desc": "Whole masoor for hearty, earthy dals.",
+   "claims": [
+    "Pure & Clean",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "masoorkali"
+  },
+  {
+   "slug": "chana-dal",
+   "file": "30-chana-dal",
+   "n": 30,
+   "cat": "dal",
+   "hi": "चना दाल",
+   "en": "Chana Dal",
+   "over": "Split Bengal Gram",
+   "desc": "Nutty chana dal for dal, halwa and snacks.",
+   "claims": [
+    "Pure & Clean",
+    "Rich In Protein",
+    "Naturally Gluten-Free"
+   ],
+   "form": "grain",
+   "tint": null,
+   "speck": null,
+   "grain": "chanadal"
+  }
+ ],
+ "grainSize": {
+  "chanadal": 6.2,
+  "chilka": 4.8,
+  "moongdhuli": 4.2,
+  "corn": 5.2,
+  "wheat": 4.6,
+  "barley": 6.0,
+  "jowar": 3.1,
+  "kabuli": 7.4,
+  "singhada": 6.0,
+  "peanut": 7.0,
+  "uradhari": 4.6,
+  "multi": 4.6,
+  "rajmachitra": 8.0,
+  "arhar": 5.4,
+  "makhana": 8.5,
+  "bajra": 2.5,
+  "moongsabut": 4.4,
+  "uradkali": 4.6,
+  "masoormalka": 4.0,
+  "masoorkali": 4.6,
+  "ragi": 1.9,
+  "sabudana": 2.6,
+  "kuttu": 4.4,
+  "rajmalal": 8.0,
+  "roastchana": 5.6,
+  "desi": 5.6,
+  "rice": 5.6,
+  "safedmatar": 5.4
+ },
+ "palette": {
+  "sky1": "#FFF6E4",
+  "sky2": "#FFD99A",
+  "sun": "#FFF9EE",
+  "ring1": "#FFE7B5",
+  "ring2": "#FFDC96",
+  "L1": "#FBC04F",
+  "L2": "#F59A2C",
+  "L3": "#E06A26",
+  "L4": "#A93A1E",
+  "ink": "#4A1A10",
+  "ink2": "#B4431C",
+  "cream": "#FFF6E6"
+ }
+}

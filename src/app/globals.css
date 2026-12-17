@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+/* Amita Foods tokens, taken from the D1 papercut labels */
+:root {
+  --sky1: #fff6e4;
+  --sky2: #ffd99a;
+  --sun: #fff9ee;
+  --ring1: #ffe7b5;
+  --ring2: #ffdc96;
+  --l1: #fbc04f;
+  --l2: #f59a2c;
+  --l3: #e06a26;
+  --l4: #a93a1e;
+  --ink: #4a1a10;
+  --ink2: #b4431c;
+  --cream: #fff6e6;
+  --leaf: #78a040;
+  --night: #2a0e08;
+  --radius: 16px;
+  --wrap: min(1200px, 100% - 2 * clamp(18px, 4vw, 48px));
+  --nav: 64px;
+}
+
+@theme inline {
+  --color-sky1: var(--sky1);
+  --color-sky2: var(--sky2);
+  --color-l1: var(--l1);
+  --color-l2: var(--l2);
+  --color-l3: var(--l3);
+  --color-l4: var(--l4);
+  --color-ink: var(--ink);
+  --color-ink2: var(--ink2);
+  --color-cream: var(--cream);
+  --color-leaf: var(--leaf);
+  --color-night: var(--night);
+  --font-display: var(--font-rozha), var(--font-tiro), serif;
+  --font-deva: var(--font-tiro), serif;
+  --font-mark: var(--font-marcellus), serif;
+  --font-sans: var(--font-mukta), system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), serif;
+}
+
+html {
+  background: var(--sky1);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--nav) + 24px);
+  -webkit-tap-highlight-color: rgba(245, 154, 44, .2);
+}
+@media (pointer: fine) { html { overscroll-behavior: none; } }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--l1); color: var(--ink); }
+
+@layer components {
+.wrap { width: var(--wrap); margin-inline: auto; }
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 11.5px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--ink2);
+}
+.h-deva { font-family: var(--font-rozha), var(--font-tiro), serif; line-height: 1.08; }
+.h-en { font-family: var(--font-marcellus), serif; line-height: 1.12; letter-spacing: -.005em; }
+.tagline { font-family: var(--font-cormorant), serif; font-style: italic; font-weight: 500; }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+
+/* buttons: one family; on hover they light up, they do not move */
+.btn {
+  --bg: var(--l4); --fg: var(--cream);
+  display: inline-flex; align-items: center; gap: .55em; min-height: 46px; padding: 0 1.3em;
+  border-radius: 999px; background: var(--bg); color: var(--fg);
+  font-weight: 700; font-size: 15px; letter-spacing: .02em;
+  transition: background-color .25s, box-shadow .25s;
+  box-shadow: 0 1px 0 rgba(255,255,255,.25) inset, 0 8px 18px -10px rgba(110,30,10,.6);
+}
+.btn:active { background: color-mix(in oklab, var(--bg) 88%, black); }
+.btn-ghost { --bg: transparent; --fg: var(--ink); box-shadow: inset 0 0 0 1.5px currentColor; }
+.btn-ghost:hover { --bg: rgba(255,255,255,.45); }
+
+/* the pointer highlight: a soft translucent circle that follows the pointer inside the element */
+.glow { --glow: rgba(255, 166, 70, .62); --glow-r: 220px; position: relative; isolation: isolate; overflow: hidden; }
+/* the highlight sits behind the content (z -1 inside its own stacking context), so it tints, never washes out */
+.glow::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; border-radius: inherit;
+  background: radial-gradient(circle var(--glow-r) at var(--gx, 50%) var(--gy, 50%), var(--glow), transparent 72%);
+  opacity: 0; transition: opacity .25s ease;
+}
+.glow:hover::after { opacity: 1; }
+/* cards also get a faint lit panel and ring so the hovered one is obvious */
+a.glow[data-card], .glow-card { transition: background-color .25s ease, box-shadow .25s ease; }
+a.glow[data-card]:hover, .glow-card:hover { background-color: rgba(255, 255, 255, .42); box-shadow: inset 0 0 0 1.5px rgba(200, 90, 40, .28), 0 18px 40px -24px rgba(110, 30, 10, .45); }
+.glow-dark { --glow: rgba(255, 170, 80, .38); }
+a.glow-dark[data-card]:hover { background-color: rgba(255, 220, 170, .07); box-shadow: inset 0 0 0 1.5px rgba(255, 200, 130, .3); }
+.btn.glow { --glow: rgba(255, 225, 170, .45); --glow-r: 90px; }
+.btn-ghost.glow { --glow: rgba(255, 170, 80, .45); }
+
+.link-u { text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; text-decoration-thickness: 1.5px; transition: text-decoration-color .25s; }
+.link-u:hover { text-decoration-color: currentColor; }
+
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 6px; box-shadow: 0 0 0 7px #ffe0a0; }
+
+.skip { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--ink); color: var(--cream); padding: 10px 16px; border-radius: 10px; }
+.skip:focus { top: 12px; }
+
+/* pills from the label */
+.pill {
+  display: inline-flex; align-items: center; gap: 7px; height: 28px; padding: 0 11px 0 5px;
+  border-radius: 999px; background: #fffbf3; box-shadow: 0 2px 6px -2px rgba(90,26,12,.35);
+  font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink);
+}
+.pill i { width: 18px; height: 18px; border-radius: 50%; background: var(--l3); display: grid; place-items: center; }
+
+}
+
+a, button, select, input, textarea, label { touch-action: manipulation; }
+#menu { overscroll-behavior: contain; }
+
+/* hero entrance: pure CSS from the first paint, so nothing flashes before scripts load */
+@keyframes rise { from { opacity: 0; transform: translate3d(0, 20px, 0); } to { opacity: 1; transform: none; } }
+.enter > * { animation: rise .9s cubic-bezier(.2,.8,.2,1) both; }
+.enter > *:nth-child(2) { animation-delay: .08s; }
+.enter > *:nth-child(3) { animation-delay: .16s; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
